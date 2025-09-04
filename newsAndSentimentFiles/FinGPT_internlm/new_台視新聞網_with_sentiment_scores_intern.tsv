@@ -1,0 +1,429 @@
+Date	Title	sentiment_score	sentiment_label
+2025-07-17	日元探底換匯「1字頭」 各大銀行祭優惠搶客	0.5	mildly positive
+2025-07-17	手機.手錶.智慧戒指通包！蘋果力甩供鏈推6款自研...	1.0	moderately positive
+2025-07-17	台積電Q2營收3982億 年增61%、每股盈餘1...	1.0	moderately positive
+2025-07-16	日產汽車宣布關閉「追濱工廠」　社長否認找鴻海談合...	-1.0	moderately negative
+2025-07-16	通膨數據上升！ 美股道瓊跌逾430點 輝達助攻「...	-1.0	moderately negative
+2025-07-15	繳稅王！台積電營所稅再破千億元 鴻海、陽明海運稅...	1.0	moderately positive
+2025-07-15	關稅未出爐！國安基金續護盤 2個月已投77億銀彈...	1.0	moderately positive
+2025-07-14	挺製造業回流美國 黃仁勳：有助台灣緩解壓力	0.5	mildly positive
+2025-07-12	不斷更新／家樂福、Mia C’bon跟進 街口支...	0.0	neutral
+2025-07-11	房市來客直直落... 6月北台灣「零成交」建案占...	-1.0	moderately negative
+2025-07-11	新壽願轉讓T17、T18給輝達 李四川：擔心有圖...	0.0	neutral
+2025-07-11	匯損衝擊！14金控上半年「獲利2192億」年減3...	-1.0	moderately negative
+2025-07-11	全國電子開出第一槍 宣布從今起暫停使用街口支付	-1.0	moderately negative
+2025-07-11	母公司遭查封人去樓空 街口支付：不影響用戶權益	-1.0	moderately negative
+2025-07-11	張忠謀94歲壽宴 林百里等企業大老祝壽	0.0	neutral
+2025-07-11	輝達收盤市值4兆美元 美股標普那指創新高	2.0	strong positive
+2025-07-10	房市衰退注意！6月風向球黃藍燈 北台新建案來客成...	-1.0	moderately negative
+2025-07-10	關稅仍未知、台積電領軍 台股漲166點收2269...	1.0	moderately positive
+2025-07-10	台積電6月營收2637億 年增26.9%月減17...	0.5	mildly positive
+2025-07-09	輝達超越蘋果、微軟 成為首家市值突破4兆美元的上...	2.0	strong positive
+2025-07-09	上半年對美出超「552億美金」　學者憂：不利關稅...	-1.0	moderately negative
+2025-07-08	首波關稅沒台灣！ 台股跌66點收22362守月線	-1.0	moderately negative
+2025-07-08	川普拉高日本關稅！日圓貶至「0.2019」成史上...	-1.0	moderately negative
+2025-07-08	台灣關稅未公布！台股觀望濃 早盤跌逾190點	-1.0	moderately negative
+2025-07-08	川普揭曉14國關稅 美股全收黑「道瓊瀉422點」	-1.0	moderately negative
+2025-07-05	防外資炒匯！央行祭「T+1」制度 學者不看好：恐...	-1.0	moderately negative
+2025-07-04	新台幣匯率升抵28.7字頭！專家曝「可能變數」	0.5	mildly positive
+2025-07-04	北市上班族月賺逾5萬 專家：僅能買偏遠小宅	-0.5	mildly negative
+2025-07-03	美越達成協議助攻多頭 台股漲135點收22712	1.0	moderately positive
+2025-07-03	聯名卡退場潮！專家：卡友辦卡更看重高回饋	1.0	moderately positive
+2025-07-03	史上最大包！台積電「百萬分紅」入袋員工全嗨翻	1.0	moderately positive
+2025-07-03	擋不住？新台幣今早驚見「28字頭」 逾3年新高	1.0	moderately positive
+2025-07-03	台股早盤強漲逾200點 台積電衝上1105元	2.0	strong positive
+2025-07-03	美越達成貿易協議 標普那指創新高	1.0	moderately positive
+2025-07-02	台幣匯率又閃現28！ 經部成立小組助中小企避險	1.0	moderately positive
+2025-07-02	6月車市回穩月增至3.4萬輛　民俗月前拚買氣	0.5	mildly positive
+2025-07-02	拉貨潮後PC市況轉弱？ 陳俊聖：宏碁在美很穩	-0.5	mildly negative
+2025-07-02	張忠謀現身戲院看《造山者》　3度揮手致意！	0.0	neutral
+2025-07-01	關稅影響漸緩...景氣「先蹲後跳」 專家看好年底...	1.0	moderately positive
+2025-07-01	昨才重貶...新台幣今「受美元破底」影響 升值7...	-1.0	moderately negative
+2025-07-01	新台幣昨暴貶今「打回原形」 早盤飆升逾7角	0.0	neutral
+2025-06-30	匯市驚見戲劇性激戰 新台幣重貶7.22角收29....	-1.0	moderately negative
+2025-06-30	28字頭再現？ 央行盯外資炒匯台幣開盤仍走升	1.0	moderately positive
+2025-06-27	台幣暴力升值！6月消費者信心指數連4跌 專家曝「...	-1.0	moderately negative
+2025-06-27	台幣強升3年見28！6月發債飆738億創近8月新...	1.0	moderately positive
+2025-06-27	美搶銅效應擴散！第一銅「最高飆7%」　電纜股走強	1.0	moderately positive
+2025-06-27	中國啤酒、熱軋鋼品涉傾銷 財政部對其開徵為期4個...	-1.0	moderately negative
+2025-06-27	新台幣續升！今早盤一度升至「28字頭」 改寫逾3...	1.0	moderately positive
+2025-06-26	台股收盤22492點、台積電1075元 新台幣衝...	1.0	moderately positive
+2025-06-26	股東會釋利多！黃仁勳霸氣揭目標 機器人、自駕車由...	1.0	moderately positive
+2025-06-26	新台幣升逾1.27角觸29.264元！ 續創逾3...	1.0	moderately positive
+2025-06-26	美股漲跌互見 輝達股價登新高「重返市值龍頭」	2.0	strong positive
+2025-06-25	美元回弱！新台幣升1.56角探29.38元 再創...	1.0	moderately positive
+2025-06-25	AI需求拉貨潮 5月工業生產指數創高連15紅	1.0	moderately positive
+2025-06-25	以伊停火、7月降息有望 美股四大指數上揚「道瓊大...	1.0	moderately positive
+2025-06-24	以伊戲劇性停火！ 亞股歡騰、油價回檔重挫7%	-1.0	moderately negative
+2025-06-24	以伊停火！台股飆高456點 飛越2萬2「收復月線...	1.0	moderately positive
+2025-06-24	新台幣強升！國銀外幣存款縮水3893億 恐有銀行...	-0.5	mildly negative
+2025-06-24	川普稱以伊停火！台股早盤大漲400點 台積電衝1...	2.0	strong positive
+2025-06-24	伊朗對美象徵性反擊 美股四大指數上揚「道瓊指數漲...	1.0	moderately positive
+2025-06-23	承億攜遠東SOGO插旗新竹　拚後年Q4試營運	1.0	moderately positive
+2025-06-23	地緣政治風險升溫　台新金：亦步亦趨謹慎小心	-1.0	moderately negative
+2025-06-21	5月全國房地合一稅近50億元 年「減2成」	1.0	moderately positive
+2025-06-21	傳美國擬撤銷晶片豁免權！台積電ADR收跌1.87...	-1.0	moderately negative
+2025-06-19	央行利率連5凍！今年經濟成長率保3% 未推第八波...	1.0	moderately positive
+2025-06-17	金控估今年經濟成長率2.8%　國內第3季景氣「恐...	1.0	moderately positive
+2025-06-17	台股早盤漲逾200點 台積電衝上1050元	2.0	strong positive
+2025-06-16	以伊戰爭油價井噴！ 布油波段漲1成維持7字頭	1.0	moderately positive
+2025-06-16	以伊交火！台股也多空交戰 小跌23點守住2200...	-0.5	mildly negative
+2025-06-16	哈日族注意！日幣又有甜甜價 匯率探「0.2082...	1.0	moderately positive
+2025-06-16	伊朗以色列衝突！ 台股開盤下跌14點至22058...	-1.0	moderately negative
+2025-06-15	外銷訂單估連四月成長！　台股仍有「4大利空」	0.5	mildly positive
+2025-06-14	全球央行「瘋囤黃金」！台灣持有量排第13　贏過英...	2.0	strong positive
+2025-06-13	廣達AI爆單德州要擴廠！ 林百里想晚十年退休	1.0	moderately positive
+2025-06-13	以伊衝突！台積電貼息中　台股跌214點守2200...	-1.0	moderately negative
+2025-06-13	新台幣一度升逾1.58角！ 觸及「29.502」...	1.0	moderately positive
+2025-06-12	台積電連9次秒填息失利！專家點主因「免驚」 張忠...	-1.0	moderately negative
+2025-06-12	5月證交稅連三黑！創28個月最大減幅 財政部點出...	-1.0	moderately negative
+2025-06-11	美中達成貿易協議希望升溫 美股四大指數收紅	1.0	moderately positive
+2025-06-10	史上次高！台積電5月營收3205億元 年增約4成	1.0	moderately positive
+2025-06-10	台積電大漲40元！台股收盤勁揚451點 衝破2萬...	2.0	strong positive
+2025-06-10	投資人靜待美中談判結果！美股4大指數漲跌互現	0.5	mildly positive
+2025-06-09	「陶朱隱園」傳聯貸欠息 中石化澄清協助溝通未背書	-0.5	mildly negative
+2025-06-09	台積電站回千元！回歸千金榜市值26兆 6/12除...	1.0	moderately positive
+2025-06-09	台股早盤漲逾百點 台積電重返千金俱樂部	2.0	strong positive
+2025-06-06	亞馬遜AWS基礎設施區域在台灣正式啟用 預計投資...	1.0	moderately positive
+2025-06-06	台灣續列匯率觀察名單 美報告罕見澄清升值傳聞	0.5	mildly positive
+2025-06-06	房市冷仍有建案逆風　新北中和單價開120萬！	-0.5	mildly negative
+2025-06-06	黃仁勳挺支持核能挨轟！ 童子賢挺核綠共存：全面廢...	-1.0	moderately negative
+2025-06-06	美股四大指數收黑 特斯拉股價重挫14%	-2.0	strong negative
+2025-06-05	台灣富豪榜洗牌！富邦蔡家兄弟擠下林百里重返榜首 ...	0.0	neutral
+2025-06-05	勞動力市場放緩 美股漲跌互見	-0.5	mildly negative
+2025-06-04	台股再爆鉅額違約交割！專家猜1原因 關稅豁免倒數...	-1.0	moderately negative
+2025-06-03	遭Google撤銷憑證信任 中華電信道歉強調「無...	-1.0	moderately negative
+2025-06-03	魏哲家股東會飆金句！美偷不走台積電技術 談海外設...	1.0	moderately positive
+2025-06-03	魏哲家認匯率影響大！親曝「毛利率降低」驚人數據：...	-0.5	mildly negative
+2025-06-02	5月房仲交易回神！最多月增10%　專家：房價最快...	1.0	moderately positive
+2025-06-02	電子權值無力撐盤 台股收跌344點險守2萬1	-1.0	moderately negative
+2025-06-02	炒匯外資抓到了！ 央行罕發「6聲明」力挺美債	1.0	moderately positive
+2025-05-31	赴阿聯設「超大晶圓廠」有譜？ 台積電：專注現有海...	0.0	neutral
+2025-05-29	永豐金證券宣布！以16.28億合併台灣匯立證券	0.0	neutral
+2025-05-29	日圓又好甜！ 台銀換匯價見0.2087半個月最佳	0.0	neutral
+2025-05-29	鴻海「輪值CEO」將轉正！劉揚偉曝「三本柱」拉成...	0.0	neutral
+2025-05-29	輝達Q1財報「營收獲利優於市場預期」 盤後股價漲...	1.0	moderately positive
+2025-05-29	美股四大指數收墨 輝達財報超預期盤後股價漲4%	2.0	strong positive
+2025-05-28	誠品4年來首度轉盈！吳旻潔憂零售成「紅海」 虛實...	1.0	moderately positive
+2025-05-28	辜仲諒捲澄清湖購地案遭重判首發聲！將於6/13股...	-1.0	moderately negative
+2025-05-27	台幣強升恐壓縮利潤 逼出企業裁員潮	-1.0	moderately negative
+2025-05-26	黃仁勳赴瑞典續拓AI版圖 盛讚川普「有遠見」	0.0	neutral
+2025-05-26	台股「關稅警戒」高檔震盪收跌115點 新台幣又現...	-1.0	moderately negative
+2025-05-26	限空令解除！台股一度下跌近百點 台積電跌9元	1.0	moderately positive
+2025-05-24	全球央行總裁年薪大評比！楊金龍「台幣300萬」僅...	0.0	neutral
+2025-05-23	國內外股市回穩！ 金管會宣布：下週一解除「限空令...	1.0	moderately positive
+2025-05-23	旋風來台8天行程滿檔！黃仁勳今早離台　下一步動向...	0.5	mildly positive
+2025-05-23	黃仁勳今離台　離台前夕雨夜再訪私廚嘆遺憾未見「F...	0.0	neutral
+2025-05-22	行程滿檔太累？黃仁勳公司大廳閉目養神 沒找「fr...	0.0	neutral
+2025-05-22	川普稅改掀美債拋售 30年期殖利率飆破5%	-1.0	moderately negative
+2025-05-22	COMPUTEX最後日開放參觀！護國神「乖」聯名...	0.0	neutral
+2025-05-22	AI基建崛起 黃仁勳預言：GPU將取代石油	1.0	moderately positive
+2025-05-21	海外總部設台灣不怕地緣政治風險？黃仁勳妙回：只是...	0.0	neutral
+2025-05-21	強調台灣應有屬於自己AI產業　黃仁勳：對台表現充...	1.0	moderately positive
+2025-05-20	賴清德站台COMPUTEX提3願景 台灣組「AI...	0.0	neutral
+2025-05-20	黃仁勳樂翻！ 蔡力行送上最愛夜市水果驚喜	0.0	neutral
+2025-05-20	黃仁勳驚喜站台劉揚偉曝情史 自虧「4000萬名錶...	1.0	moderately positive
+2025-05-19	輝達台灣總部插旗北士科　進駐再帶動房價？房仲「這...	1.0	moderately positive
+2025-05-19	輝達總部在北士科！ 「鄰居」仁寶陳瑞聰：期待	0.0	neutral
+2025-05-19	輝達選址北士科！ 仁寶、華碩、英業達都在附近	0.0	neutral
+2025-05-19	再提台灣重要性！ 黃仁勳演講高喊「台灣是我家」	0.0	neutral
+2025-05-19	輝達台灣總部證實插旗北士科　黃仁勳開玩笑喊「有點...	1.0	moderately positive
+2025-05-18	黃仁勳5訪花娘小館　台語誇讚白菜「揪齁呷」	0.0	neutral
+2025-05-18	黃仁勳今晚不去夜市了！坦言對「這件事」很緊張　再...	0.0	neutral
+2025-05-17	黃仁勳宴請供應鏈夥伴 「兆元宴」再現 仁寶首...	1.0	moderately positive
+2025-05-17	黃仁勳再訪磚窯！多位供應鏈大咖齊聚「兆元宴」	0.0	neutral
+2025-05-17	中午沒有「兆元宴」！黃仁勳改去大安「這餐廳」　與...	1.0	moderately positive
+2025-05-16	與魏哲家共進晚餐 黃仁勳大讚「1食物」：我們度過...	1.0	moderately positive
+2025-05-16	繼台灣設立海外總部後　傳輝達擬設上海研發中心	1.0	moderately positive
+2025-05-16	黃仁勳抵台行程滿檔！明午有「兆元宴」　晚間出席世...	1.0	moderately positive
+2025-05-16	輝達台灣總部落腳何處？ 黃仁勳預告：下週一演講將...	1.0	moderately positive
+2025-05-16	小摩CEO稱「衰退風險未解除」 美股四大指數漲跌...	-0.5	mildly negative
+2025-05-15	北市百億指標大案掛蛋！房市520檔推案不到200...	-1.0	moderately negative
+2025-05-14	現金股利5元季配新高！ 台積電勁揚30元至999	1.0	moderately positive
+2025-05-14	台積電出售無使用規劃設備給VSMC 交易額上看7...	1.0	moderately positive
+2025-05-14	美國4月通膨放緩 美股主要指數普遍上揚	1.0	moderately positive
+2025-05-13	新台幣連六貶 今重貶1.39角收在30.455元	-1.0	moderately negative
+2025-05-13	黃仁勳傳今來台會合妻女！台股開紅盤 專家：回補「...	1.0	moderately positive
+2025-05-13	台股開盤上衝逾400點！ 台積電上漲33元至99...	1.0	moderately positive
+2025-05-13	美中貿易戰降溫 美股全面收紅「道瓊大漲1160點...	1.0	moderately positive
+2025-05-12	台積電產能超搶手！傳美國3廠全預訂一空　年營收有...	1.0	moderately positive
+2025-05-12	黃仁勳今晚降落台灣？傳將宣布輝達台總部選址 一週...	1.0	moderately positive
+2025-05-12	美中貿易談判有「重大進展」 台股開盤大漲逾200...	1.0	moderately positive
+2025-05-11	股災再加碼！魏哲家砸千萬買20張台積電 黃仁勳將...	-1.0	moderately negative
+2025-05-10	央行禿鷹金檢揪出炒匯嫌疑犯！匯入資金卻「查無用途...	-1.0	moderately negative
+2025-05-09	台積電公布4月營收衝3495億 　再創歷史新高	1.0	moderately positive
+2025-05-09	美英達成協議、川普呼籲買股 美股四大指數收紅	1.0	moderately positive
+2025-05-08	談台幣匯率狂結巴 楊金龍自認「口才不好」：沒有難...	0.0	neutral
+2025-05-08	聯準會利率按兵不動 晶片股撐盤美股收漲	0.0	neutral
+2025-05-06	匯率狂升！機械廠2天訂單賠300萬急停出貨 吳東...	0.5	mildly positive
+2025-05-06	央行趕跑禿鷹？ 新台幣升轉貶午盤守住30字頭	1.0	moderately positive
+2025-05-06	新台幣力守30元大關！航運、傳產類股走強　台股盤...	1.0	moderately positive
+2025-05-06	新台幣開盤30.125元...早盤一度觸及29元...	-0.5	mildly negative
+2025-05-05	台幣狂升受災戶！美元薪酬上班族哀號：一週「變相減...	-1.0	moderately negative
+2025-05-05	新台幣匯率激升一度29字頭　央行列7點聲明：美方...	1.0	moderately positive
+2025-05-05	創近3年新高！新台幣兌美元升破30元大關 升值9...	1.0	moderately positive
+2025-05-05	台幣狂升！央行16:30召開記者會 楊金龍親上火...	1.0	moderately positive
+2025-05-05	猛漲擋不住！新台幣早盤再度飆漲逾1元　一度衝破3...	2.0	strong positive
+2025-05-03	新台幣下週現「二字頭」？ 匯率狂升原因曝	1.0	moderately positive
+2025-05-02	黃仁勳10年來首度調薪　總年薪曝光	0.0	neutral
+2025-05-02	央行才澄清...新台幣盤中狂飆近9角最高31.1...	-1.0	moderately negative
+2025-05-02	微軟、Meta財報亮眼領漲 美股四大指數全面上揚	1.0	moderately positive
+2025-05-01	美第1季GDP萎縮0.3% 美股震盪「收盤漲跌互...	-0.5	mildly negative
+2025-04-30	台股多頭助攻！ 2023年平均家庭財富達1889...	1.0	moderately positive
+2025-04-29	報稅季將至！ 信用卡優惠戰開打 最高回饋26%	1.0	moderately positive
+2025-04-29	童子賢警告！川普關稅恐致美國貨架空蕩 像第三世界	-1.0	moderately negative
+2025-04-28	台積電漲10元帶動走高！台股開盤上漲逾百點 收復...	1.0	moderately positive
+2025-04-25	Fed官員釋6月降息訊號 美股四大指數收紅	1.0	moderately positive
+2025-04-24	台股激情僅1天 今漲百點後賣壓湧收跌160點	-1.0	moderately negative
+2025-04-24	台股開盤漲破百點火速收斂！ 台積電886元開出	1.0	moderately positive
+2025-04-24	美中貿易戰有望降溫！美股四大指數收紅 道瓊上漲4...	1.0	moderately positive
+2025-04-23	台股盤中飆漲逾700點！外資、大股東避險 專家：...	2.0	strong positive
+2025-04-22	鮑爾不降息再遭川普開轟 美股四大指數收盤全下跌	-1.0	moderately negative
+2025-04-21	魏哲家年薪曝光！ 台積電23位高管薪酬破億	0.0	neutral
+2025-04-21	川普新籌碼不只關稅 台灣恐再遭列「匯率操縱國」	-1.0	moderately negative
+2025-04-21	台積電下跌15元 台股挫288點險跌破萬九	-1.0	moderately negative
+2025-04-21	美國製造好燒錢！ 台積電亞利桑那廠去年虧143億	-1.0	moderately negative
+2025-04-19	美國關稅談判仍有高度不確定性　金管會：持續延長3...	-1.0	moderately negative
+2025-04-18	美國股債市　因復活節休息1天	0.0	neutral
+2025-04-18	台積電法說叫好不叫座？ 台股震盪只小漲56點	-0.5	mildly negative
+2025-04-17	關稅帶來不確定性！ 台積電霸氣喊「沒客戶被影響」	-1.0	moderately negative
+2025-04-17	台積電與英特爾合資公司？ 魏哲家親給答案闢謠	1.0	moderately positive
+2025-04-17	台股收盤下跌129點　台積電跌8元至847	-1.0	moderately negative
+2025-04-17	台積電財報 2025年Q1每股稅後純益13.9...	1.0	moderately positive
+2025-04-17	台股開盤下跌超過200點 台積電跌破850元	-1.0	moderately negative
+2025-04-17	鮑爾不急調利率疑暗示「不急降息」 美股四大指數全...	-0.5	mildly negative
+2025-04-16	輝達遭出口禁令拖累...帶頭領跌！ 美股開盤齊下...	-1.0	moderately negative
+2025-04-16	輝達收到H20禁令！ 11檔含輝ETF全綠「最重...	-1.0	moderately negative
+2025-04-16	關稅談判5國優先...沒有台灣！ 工商大老點出「...	-1.0	moderately negative
+2025-04-16	輝達爆雷台積電跌22元！台股摔389點失5日線 ...	-2.0	strong negative
+2025-04-16	美債換百年零息債？ 楊金龍：等同倒債	-1.0	moderately negative
+2025-04-16	輝達H20禁令利空！台股盤中重挫 專家：台積電法...	-1.0	moderately negative
+2025-04-16	關稅效應走勢平緩 美股三大指數收盤走低	-1.0	moderately negative
+2025-04-15	銀行股交易表現超出預期！ 美股週二開盤上揚	1.0	moderately positive
+2025-04-15	電金傳齊攻！ 台股強漲344點 收19857逼2...	1.0	moderately positive
+2025-04-15	昨會面台積電 蘇姿丰：台灣供應鏈對AMD非常重要	1.0	moderately positive
+2025-04-15	川普擬豁免部分關稅 美股四大指數全收紅	1.0	moderately positive
+2025-04-14	台股震盪逾500點！終場翻黑收在19513點 台...	-1.0	moderately negative
+2025-04-14	台積電紅翻黑震盪！台股短線4個「空轉多」訊號 專...	-1.0	moderately negative
+2025-04-14	晶片業推演課稅「3劇本」 憂最重逾100%	-1.0	moderately negative
+2025-04-14	國安基金護盤銀彈擬翻倍增至1兆！ 財政部支持：已...	1.0	moderately positive
+2025-04-14	美關稅豁免又轉彎！台股開盤上漲近500點 台積電...	1.0	moderately positive
+2025-04-13	代工「活路條款」！美曝關稅豁免清單 分析師：週一...	0.5	mildly positive
+2025-04-12	美關稅政策變數大！ 金管會宣布限空令再延一週	-1.0	moderately negative
+2025-04-12	關稅戰降溫？ 美股週五收盤翻紅、道瓊漲619點	1.0	moderately positive
+2025-04-11	美中掀「關稅之亂」 美股週五開盤持續震盪	-1.0	moderately negative
+2025-04-11	美元創近3年來最大跌幅　投資者湧入日圓、瑞郎避險	-2.0	strong negative
+2025-04-11	國安基金出手穩盤？　台股早盤震盪站回萬九	1.0	moderately positive
+2025-04-11	國安基金進場？ 台股翻紅站回萬九大關	1.0	moderately positive
+2025-04-11	賣壓再度湧現！美股收盤重挫 道瓊下跌逾千點	-1.0	moderately negative
+2025-04-10	貿易戰恐對經濟造成長期損害　美股3指數開盤「走跌...	-1.0	moderately negative
+2025-04-10	證實光陽高層爆內鬨！ 董事長柯勝峯宣布辭職	-2.0	strong negative
+2025-04-10	收復萬九！台股一天飆1608點創史上最大漲點 成...	2.0	strong positive
+2025-04-10	今年GDP難保2？ 主計總處估最差僅1.64％	-1.0	moderately negative
+2025-04-10	台股開盤暴漲逾1600點重回萬九！ 台積電飆至8...	2.0	strong positive
+2025-04-10	川普暫緩對等關稅90天！美股四大指數飆漲 道瓊、...	2.0	strong positive
+2025-04-09	國安基金護盤「台股跌第三慘」 8家上市櫃庫藏股自...	-1.0	moderately negative
+2025-04-09	國安基金護盤仍失守萬八　台積電跌至785元	-1.0	moderately negative
+2025-04-09	關稅戰今生效！美股暴漲震盪走低 四大指數收盤紅翻...	1.0	moderately positive
+2025-04-08	國安基金進場消息奏效 台股夜盤急拉反彈	1.0	moderately positive
+2025-04-08	美股復活回血！道瓊強彈逾1千點 台積電ADR漲3...	1.0	moderately positive
+2025-04-08	台股連2日重挫　國安基金宣布進場護盤！	1.0	moderately positive
+2025-04-08	躲對等關稅？ 蘋果3月底包5貨機運iPhone赴...	0.5	mildly positive
+2025-04-08	台股失守萬九！收盤跌772點　台積電挫32元收8...	-1.0	moderately negative
+2025-04-08	台股狂跌憂「斷頭潮」 國安基金進場須符合2大條件	-1.0	moderately negative
+2025-04-08	亞股止血翻紅！日股反彈漲近2000點 中國「國家...	2.0	strong positive
+2025-04-08	台股開盤再跳水跌915點！台積電797元開出 今...	-1.0	moderately negative
+2025-04-08	暴跌後回穩！美股跌勢趨緩 4大指數收盤漲跌互見	1.0	moderately positive
+2025-04-07	台股936檔跌停！　證交所：明日禁止平盤下放空	-1.0	moderately negative
+2025-04-07	台股創史上最慘跌點、跌幅！　國安基金發聲「不排除...	-2.0	strong negative
+2025-04-07	擁國內剛性消費需求！ 電信3雄成抗跌避風港	1.0	moderately positive
+2025-04-07	房市雪上霜？台股跌2065點 建商憂骨牌效應	-1.0	moderately negative
+2025-04-07	台股跌2065點、19232點作收！創史上最慘跌...	-1.0	moderately negative
+2025-04-07	「黑色星期一」股匯雙殺！　新台幣一度貶破33.2...	-1.0	moderately negative
+2025-04-07	台股開盤重挫逾2000點失守2萬點！ 台積電跌停...	-2.0	strong negative
+2025-04-06	川普大刀台股恐血崩？　專家曝：台積電ADR市值已...	-1.0	moderately negative
+2025-04-06	美國對等關稅恐衝擊台股　金管會推首波「3大救市措...	-1.0	moderately negative
+2025-04-06	關稅戰金價反挫！黃金3天跌近5% 「利多出盡」專...	-1.0	moderately negative
+2025-04-06	台股週一挫咧等？金管會傳備「18套劇本」救市 專...	1.0	moderately positive
+2025-04-05	道瓊市值蒸發近200兆、那指跌熊市！川普促Fed...	-1.0	moderately negative
+2025-04-05	川普關稅血洗！台股週一恐崩2000點 專家憂台幣...	-1.0	moderately negative
+2025-04-05	反制川普！中國對美加徵34%關稅 美股全面重挫「...	-1.0	moderately negative
+2025-04-04	中國對美祭報復性關稅！道瓊跌千點　4萬大關已失守	-1.0	moderately negative
+2025-04-03	川普關稅大刀挫美股！道瓊開盤狂瀉逾千點　那指下挫...	-2.0	strong negative
+2025-04-03	川普對等關稅震撼亞股！ 越南摔最慘、陸股僅跌0....	-1.0	moderately negative
+2025-04-03	川普揮關稅大刀 台指期夜盤「瞬間崩跌」	-1.0	moderately negative
+2025-04-03	遭美課32％對等關稅 台灣「出口導向」產業首當其...	-1.0	moderately negative
+2025-04-02	2025年富豪榜出爐！ 廣達林百里蟬聯台灣首富	0.0	neutral
+2025-04-02	川普關稅前繫安全帶？ 台股多空纏鬥小漲18點	0.5	mildly positive
+2025-04-01	取代台積電？聯電傳與格芯合併股價漲近3%	0.0	neutral
+2025-04-01	台股收盤大漲584點！3月寫6大黑歷史 專家籲觀...	2.0	strong positive
+2025-04-01	聯電傳合併美廠格變「美國企業」！盤中一度漲超5%...	1.0	moderately positive
+2025-03-31	全台首宗金控公司合意併購案！ 台新新光估7月完成...	0.5	mildly positive
+2025-03-31	「新新併」終成真！台新金合併新光金案 今獲金管會...	1.0	moderately positive
+2025-03-31	台股創收盤「第4大跌點」！國安基金進場護盤？ 財...	-1.0	moderately negative
+2025-03-31	對等關稅拖累！台股重挫906點「史上第4大」 台...	-1.0	moderately negative
+2025-03-31	台股開盤狂崩超過600點！台積電920元開出 下...	-2.0	strong negative
+2025-03-28	台股挫348點下探半年新低　3月已跌1450點	-1.0	moderately negative
+2025-03-27	黃仁勳大哥現身GTC！ 黃仁傑認證：弟弟是每個媽...	0.0	neutral
+2025-03-27	台積電跌19元　台股早盤崩333點失守2萬2關卡	-1.0	moderately negative
+2025-03-26	房貸壞帳連7升！ 2月國銀逾放額近80億創3年新...	-1.0	moderately negative
+2025-03-25	蘋果迎AI新品！i18傳採台積電2nm製程　Ap...	1.0	moderately positive
+2025-03-25	川普關稅態度傳軟化　美股收盤勁揚	1.0	moderately positive
+2025-03-24	電價審議週五登場　郭智輝喊話盼立院撥補台電	-1.0	moderately negative
+2025-03-24	央行強化金檢！　329檔預售屋稽查鎖定5重點	1.0	moderately positive
+2025-03-24	日經雜誌點出台積電崛起4關鍵！ 網分享「台積電之...	0.0	neutral
+2025-03-24	董事長賈永婕宣布　台北101攜手國泰人壽進軍台中	1.0	moderately positive
+2025-03-22	台積電高雄廠提前擴產「估投資4兆」　2奈米、A1...	1.0	moderately positive
+2025-03-20	央行利率連4凍 未再推第8波房市管制	1.0	moderately positive
+2025-03-19	不怕被AI取代！外媒分析「7大職業」未來是鐵飯碗...	1.0	moderately positive
+2025-03-19	台積電盤中跌破960元！輝達GTC大會沒激勵 專...	-1.0	moderately negative
+2025-03-18	玉山金宣布收購保德信投信 砸27.62億元擴大版...	1.0	moderately positive
+2025-03-18	台灣金聯釋全國百戶平價宅！近市價9折 300萬入...	0.5	mildly positive
+2025-03-18	一甩外資賣壓陰霾　台積電連8度上演秒填息	1.0	moderately positive
+2025-03-18	靜待Fed會議、輝達GTC大會　美股收揚「道瓊上...	1.0	moderately positive
+2025-03-17	GTC大會輝達概念股暖場！台股重返22000點 ...	1.0	moderately positive
+2025-03-14	台積電不是國營企業！郭智輝遭疑審查不嚴 罕撂重話...	1.0	moderately positive
+2025-03-14	關稅貿易大戰不斷升級　美股道瓊下挫537點	-1.0	moderately negative
+2025-03-13	台積電合資救英特爾「百害無一利」 專家看壞2原因...	-1.0	moderately negative
+2025-03-12	減少對輝達依賴　傳Meta找台積電合作AI晶片	1.0	moderately positive
+2025-03-12	路透：台積電找輝達超微等企業 擬「合資」營運英特...	1.0	moderately positive
+2025-03-12	台股開紅盤！台積電漲超20元 今年2個月證交稅衝...	1.0	moderately positive
+2025-03-12	台股開盤上漲100點 台積電開盤價980元	1.0	moderately positive
+2025-03-12	美加關稅戰反覆不定　美股四大指數盡墨	-1.0	moderately negative
+2025-03-11	租屋族可省萬元！房租費抵稅新制上路　名下有房也能...	1.0	moderately positive
+2025-03-11	台股收盤大跌388點 台積電跌27元至971	-2.0	strong negative
+2025-03-11	台積電擴大美投資　前研發處長：恐被迫分割成2公司	-1.0	moderately negative
+2025-03-11	台股早盤狂瀉逾600點 台積電跌35元失守970	-1.0	moderately negative
+2025-03-10	台積電失守千元　台股收22459點逾3個月新低	-1.0	moderately negative
+2025-03-10	面對電價調漲、加徵關稅衝擊　專家：央行「預防性升...	-0.5	mildly negative
+2025-03-07	魏哲家親上火線股民不買單！ 台積電今開盤1005...	-2.0	strong negative
+2025-03-06	台積電非補助才投資！魏哲家只要求「公平」 總統：...	1.0	moderately positive
+2025-03-06	劉德音台積電經驗助美光AI布局 昔斷言「最新製程...	1.0	moderately positive
+2025-03-06	家樂福分手玉山聯名卡　中信、國泰搶吃大餅	0.0	neutral
+2025-03-05	擴廠美國傳南部3座廠遭砍？ 台積電：對台投資計畫...	-1.0	moderately negative
+2025-03-04	宣布加碼美3.3兆！魏哲家會川普 「台積電投資」...	1.0	moderately positive
+2025-03-04	「錢」景看好！16產業「起薪排名」出爐 　這職業...	1.0	moderately positive
+2025-03-04	台積電加碼投資台股震盪 分析師：跟美買4年「免死...	1.0	moderately positive
+2025-03-03	台股收盤跌！台積電陷「千元保衛戰」專家9字箴言 ...	-1.0	moderately negative
+2025-03-03	國旅住宿跟漲？4月若調電價　飯店業者：每晚至少貴...	-0.5	mildly negative
+2025-03-03	台積電今開盤陷千元保衛戰 大盤一度跌超400點「...	-1.0	moderately negative
+2025-03-01	時代的眼淚！21年歷史的Skype掰掰了　微軟：...	-0.5	mildly negative
+2025-02-27	MSCI生效尾盤爆量　台股跌349點季月線都破	-1.0	moderately negative
+2025-02-24	疫情再起？中國又現新蝙蝠冠狀病毒　防疫股逆勢走強	1.0	moderately positive
+2025-02-20	川普再簽行政命令　終止拜登「加密貨幣戰爭」！	0.0	neutral
+2025-02-20	財政部打炒房！新增豪宅門檻　北市每坪120萬元、...	-1.0	moderately negative
+2025-02-18	推離峰騎到飽！Gogoro拚損益兩平　達人曝車主...	0.5	mildly positive
+2025-02-18	台積電最後翹尾巴 台股再漲160點續創蛇年高	1.0	moderately positive
+2025-02-17	英特爾傳分家！台積電、博通分別接手 業界憂：恐被...	-1.0	moderately negative
+2025-02-17	臺馬二號海纜全斷！數發部「啟動1機制」估：最快3...	-1.0	moderately negative
+2025-02-15	美方施壓台積電劇本寫好了　魏哲家提3招回應	-1.0	moderately negative
+2025-02-14	國人去年刷卡近4.7兆創史上新高！信用卡達人推3...	1.0	moderately positive
+2025-02-14	蘋果發表會2/19登場！專家預測5新品曝光：蘋果...	1.0	moderately positive
+2025-02-13	台積電首次美國董事會通過7決議 增資子公司百億美...	1.0	moderately positive
+2025-02-12	台積電董事會決議通過每股配4.5元 6/12除息	0.0	neutral
+2025-02-12	關稅威脅 外媒：台積電可能讓先進封裝赴美	-1.0	moderately negative
+2025-02-11	春節效應！航空四傑1月營收創新高 長榮飆破200...	1.0	moderately positive
+2025-02-11	OpenAI第1代自研晶片　傳今年送台積電生產	0.0	neutral
+2025-02-10	台積電將首次在美開董事會！傳擬加碼投資美廠產能 ...	1.0	moderately positive
+2025-02-10	台積電1月營收2932億「史上次高」 地震損失5...	0.5	mildly positive
+2025-02-10	《富爸爸》作者曝史上最大股災恐2025成真！黃金...	-1.0	moderately negative
+2025-02-06	去年破發仍超額配息！00943本月「無息可發」 ...	-0.5	mildly negative
+2025-02-06	房市榮景不再！6都1月買賣移轉數雙減　房價修正「...	-1.0	moderately negative
+2025-02-04	搶攻電子閱讀商機 彩晶類紙護眼螢幕首亮相	1.0	moderately positive
+2025-02-03	金蛇開紅盤不順！台股雙利空重挫830點第4慘 台...	-1.0	moderately negative
+2025-02-03	台積電根留台灣！1奈米傳落腳「這裡」　可容納6座...	1.0	moderately positive
+2025-02-03	關稅戰、DeepSeek雙風暴！台股蛇年開盤重挫...	-1.0	moderately negative
+2025-01-31	蘋果最新財報營收、獲利佳 毛利率創歷史新高	1.0	moderately positive
+2025-01-28	輝達股價因DeepSeek重挫 黃仁勳身價驟減「...	-1.0	moderately negative
+2025-01-24	嘉義強震衝擊！台積電傳設備位移、晶圓損6萬片　供...	-1.0	moderately negative
+2025-01-23	Google砸81.9億買下宏達電XR研發團隊 ...	1.0	moderately positive
+2025-01-23	川普宣布5千億AI基建計畫 美股全面收紅	1.0	moderately positive
+2025-01-22	擊敗東區、西門町！北捷10大最貴店租出爐 「每坪...	0.0	neutral
+2025-01-22	台積電昂首 台股龍年封關漲225點全年大漲542...	1.0	moderately positive
+2025-01-21	房地合一稅收王出爐！屋主轉手獲利豐　個人房地稅收...	1.0	moderately positive
+2025-01-20	新屋「低首付」衝買氣　低購屋門檻為房市破冰	0.5	mildly positive
+2025-01-18	黃仁勳與張忠謀夫妻共進晚餐 再奔通化夜市「阿婆水...	0.0	neutral
+2025-01-17	餐飲祭10個月年終留才　4大企業加薪福利曝「這家...	1.0	moderately positive
+2025-01-16	全家餐飲年終10個月、調薪最高5%！速食店連漲4...	0.5	mildly positive
+2025-01-16	沒2千萬新北難買房！新北最貴區大洗牌　中和均價3...	0.5	mildly positive
+2025-01-16	黃仁勳出席矽品新廠揭幕再掀「仁來瘋」 簽名合照來...	1.0	moderately positive
+2025-01-16	台積電2024年獲利創新高！每股純益45.25元...	1.0	moderately positive
+2025-01-16	黃仁勳今天來台！傳出將拜會台積電 下午赴矽品揭牌...	1.0	moderately positive
+2025-01-15	輝達半數員工「身價破8億台幣」　他揭高壓工作離職...	-0.5	mildly negative
+2025-01-15	台版「地面師」！ 3年不法所得1.4億 揭詐騙手...	-1.0	moderately negative
+2025-01-15	直擊「最美移動餐廳」 開箱日本東北鐵道Emoti...	0.0	neutral
+2025-01-15	台積電明法說跌25元　台股挫282點又破半年線	-1.0	moderately negative
+2025-01-15	矽品科技證實 黃仁勳16日赴台中潭科廠揭幕！	1.0	moderately positive
+2025-01-14	領到年終怎麼用？ 「保單、股市、ETF」分散布局...	0.0	neutral
+2025-01-14	近5年公寓漲贏大樓！竹縣飆1.24倍最兇猛　台南...	0.0	neutral
+2025-01-13	封關倒數股匯雙殺！台股摜破2萬3丟半年線 台幣貶...	-1.0	moderately negative
+2025-01-12	黃仁勳來台、台積電法說 龍年台股封關行情「2推手...	1.0	moderately positive
+2025-01-10	租屋族好苦！去年房租年增2.45% 創28年高	-1.0	moderately negative
+2025-01-10	輝達開金口？傳相中「這塊地」作台灣總部　專家點出...	0.0	neutral
+2025-01-09	小基地高風險！新北還有220件「鳥籠危老案」　最...	-1.0	moderately negative
+2025-01-09	阿聯酋200億投資AI中心「鴻海成贏家」 拜登傳...	1.0	moderately positive
+2025-01-09	黃仁勳一句至少再等15年！量子股最慘崩45%　D...	-1.0	moderately negative
+2025-01-09	美要合法收關稅？　台股再跌326點收最低2308...	-1.0	moderately negative
+2025-01-08	輝達團隊1年前就曾來台尋地 經長曝海外總部選址「...	0.0	neutral
+2025-01-08	「新新併」開綠燈！公平會2關鍵放行台新金結合新光...	1.0	moderately positive
+2025-01-08	黃仁勳證實回台參加輝達尾牙 喊「一定要去夜市」看...	1.0	moderately positive
+2025-01-07	銀行發財水、發財金過金庫「招財」！專家曝旺撇步：...	0.5	mildly positive
+2025-01-07	六角聯姻翰林茶館2.7億併購！「飲+餐」營收拚雙...	0.5	mildly positive
+2025-01-07	CES展直擊！黃仁勳演講新品連發　號稱全球最小A...	1.0	moderately positive
+2025-01-07	黃仁勳CES開講！台積電觸1160元新高 台股盤...	1.0	moderately positive
+2025-01-07	2025土地現值榜出爐！「全國最貴地王」霸榜12...	0.0	neutral
+2025-01-06	3飯店今年參戰！台灣年均破萬元房價誕生？專家揭酒...	1.0	moderately positive
+2025-01-06	台積電大漲50元！飆1125元刷新天價　台股強漲...	2.0	strong positive
+2025-01-06	台積電發爐！ 一度衝上1120元刷新天價　台股3...	1.0	moderately positive
+2025-01-06	AI助攻　台積電大漲35元刷1110元天價	1.0	moderately positive
+2025-01-03	年薪上看百萬！12金控招募3.3萬人　「這背景人...	1.0	moderately positive
+2024-12-31	台股2024年漲5104點「世界第三強」！股民均...	1.0	moderately positive
+2024-12-30	央行重手打炒房！房仲明年Q2恐爆收店潮　「炒作區...	-1.0	moderately negative
+2024-12-27	金融業再傳喜事！永豐金豪砸近600億　取得京城銀...	1.0	moderately positive
+2024-12-26	2025房市預測量縮價跌！專家曝「明年最大未爆彈...	-1.0	moderately negative
+2024-12-24	想要「實坪制」房價卻更貴？專家揭3大主因推動困難	-1.0	moderately negative
+2024-12-24	12強、演唱會帶旺內需發燙　零售、批發、餐飲3業...	1.0	moderately positive
+2024-12-20	央行蛇年套幣開賣　限量8萬套比龍年少1萬套	0.0	neutral
+2024-12-19	央行不打房了！「利率連3凍」原因曝　房制管制一次...	1.0	moderately positive
+2024-12-19	Fed放鷹！台股盤中摜破月季線「收盤跌236點」...	-1.0	moderately negative
+2024-12-18	換工作卡實在　93%上班族不等年終「想年前跳槽」	1.0	moderately positive
+2024-12-18	餐飲搶人！王品起薪多7%　鼎泰豐薪資上看59K	0.0	neutral
+2024-12-17	台股翻黑跌21點收23018點　台積電收1075...	-1.0	moderately negative
+2024-12-16	9月來預售屋交易崩7成！代銷等嘸人放無薪假　「這...	-1.0	moderately negative
+2024-12-16	看好明年！台股今年大漲28% 有望挑戰2009年...	2.0	strong positive
+2024-12-13	0050換股倒數！　台化告急 AI、航運族群受矚...	-1.0	moderately negative
+2024-12-11	比特幣暴跌！59萬人爆倉哀號「1210災難日」　...	-2.0	strong negative
+2024-12-10	前10月實質總薪資創4年新高　「這產業」景氣變好...	1.0	moderately positive
+2024-12-10	難忍高物價、高房價？ 11月逾2千人當「脫北族」	-0.5	mildly negative
+2024-12-09	國產車自製率新政衝擊　現代及MG「這款車」傳快恢...	-1.0	moderately negative
+2024-12-06	馬斯克、Meta大手筆擴充AI軍備　「這幾家」台...	1.0	moderately positive
+2024-12-06	台股多空交戰震盪逾200點　收盤23193跌74...	-1.0	moderately negative
+2024-12-05	比特幣首破10萬美元大關 創下歷史新高	1.0	moderately positive
+2024-12-04	被戒嚴嚇趴！ 韓元換匯驚見0.02512元超甜價	-1.0	moderately negative
+2024-12-04	金融動盪！南韓6小時「戒嚴風暴」 爆投資人擠兌	-1.0	moderately negative
+2024-12-03	1億大樂透一注獨得！ 幸運獎落台北市	0.0	neutral
+2024-12-02	央行重手打炒房「明年房價會跌？」建商董座估1區域...	-1.0	moderately negative
+2024-12-02	「公公」也想併！兆豐、第一金、合庫3投信擬整併 ...	0.5	mildly positive
+2024-12-02	台股開高走高！台積電重回千金股 開盤大漲24元至...	1.0	moderately positive
+2024-11-29	等待26年！ 半導體教父《張忠謀自傳》下冊上架	0.0	neutral
+2024-11-29	美新晶片管制擬鎖定HBM　台廠評估影響有限	0.0	neutral
+2024-11-29	台積電失守千元！ 台股收22262點週線月線皆黑	-1.0	moderately negative
+2024-11-28	悶了2個月！ 美債ETF回神 專家看好降息助攻	1.0	moderately positive
+2024-11-28	台股震盪走跌！ 台積電收漲0.5% 守住千元大關	0.5	mildly positive
+2024-11-27	川普新關稅「大國博弈」 劉揚偉有信心：鴻海受影響...	1.0	moderately positive
+2024-11-27	川普加徵關稅引動盪！台股開高走低收盤跌343點 ...	-1.0	moderately negative
+2024-11-26	網友盼11/24變國定假日　吳東亮：台灣已經放很...	0.0	neutral
+2024-11-26	川普放話3國首波關稅　台股跌269點回防季線	-1.0	moderately negative
+2024-11-25	台灣勇奪12強冠軍！ 大魯閣股價直奔漲停	2.0	strong positive
+2024-11-21	央行管制發威！10月指標建案每週僅賣1組　直逼疫...	-1.0	moderately negative
+2024-11-21	輝達Q3財報營收創紀錄！ 盤後股價卻重挫逾5%「...	-1.0	moderately negative
+2024-11-19	電金傳齊走高　台股漲302點收22484重返5日...	1.0	moderately positive
+2024-11-19	國際金價上週跌逾4.5%　創近3年最大單週跌幅	-1.0	moderately negative
+2024-11-18	虎航轉上市11/19起公開申購　抽中現賺逾3.5...	0.0	neutral
+2024-11-16	拜登政府批准補助台積電66億美元　魏哲家：加速在...	1.0	moderately positive
+2024-11-15	「新新併」審查確定延期　公平會：結果將在明年1/...	-0.5	mildly negative
+2024-11-14	台股跌144點收22715點　台積電收平盤	-0.5	mildly negative
+2024-11-13	台積電Q3每股配息4.5元！台股開盤跌86點 專...	-1.0	moderately negative
+2024-11-13	稅收提前達標！前10個月已3兆2951億 財政部...	1.0	moderately positive
+2024-11-12	金價暴跌創近1個月低！20萬黃金存摺上月沒賣　帳...	-1.0	moderately negative
+2024-11-12	台積電重摔逾3% 台股跌547點收22981失月...	-1.0	moderately negative

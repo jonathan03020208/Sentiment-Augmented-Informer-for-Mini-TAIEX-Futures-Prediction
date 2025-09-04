@@ -1,0 +1,48 @@
+Date	Title	sentiment_score	sentiment_label
+2025-07-17	美進口商品零關稅恐衝擊汽車業 業者籲先調貨物稅	-0.5	mildly negative
+2025-07-10	川普公布2波關稅名單未見台灣 政院：正洽約下次實體談判時間	-1.0	moderately negative
+2025-07-01	從庶民水果變奢侈品 台灣荔枝為何連年減產、售價翻倍？【圖解】	-1.0	moderately negative
+2025-06-26	新台幣強升衝擊出口導向機械業 公會：有業者不接單恐致無薪假	-0.5	mildly negative
+2025-06-19	央行今開理監事會議 市場關注利率決策	0.0	neutral
+2025-06-14	電務人員正取不足額 台鐵：將獨立對外再招募	-1.0	moderately negative
+2025-06-06	外界質疑美國干預台匯率政策 美財政部提3點聲明澄清	-1.0	moderately negative
+2025-05-29	台獲WOAH授證為豬瘟非疫國 成亞洲唯一無3大豬病國	0.5	mildly positive
+2025-05-23	黃仁勳離台最後一晚 預告將深化與台灣合作	1.0	moderately positive
+2025-05-16	19廠商受美關稅衝擊實施減班 製造業占比最高	-1.0	moderately negative
+2025-05-13	美中關稅休戰美股3大指數齊漲 道瓊大漲1160點	1.0	moderately positive
+2025-05-09	Uber Eats指平均時薪270元 工會批不符合外送員工作實情	-1.0	moderately negative
+2025-05-06	台幣今再度升破30元 卓揆：不容許禿鷹炒匯	1.0	moderately positive
+2025-05-02	公車客運業雇員創新低 全聯會：6月底調漲運價盼加薪	0.5	mildly positive
+2025-04-30	台股限空令何時解除？ 彭金隆：視關稅談判結果	0.0	neutral
+2025-04-25	估外需將因美關稅政策轉弱 台經院下修GDP成長率至2.91%	-1.0	moderately negative
+2025-04-21	不確定因素持續干擾股市 台股早盤開低走低	-1.0	moderately negative
+2025-04-17	台積電法說會破除合併Intel傳聞 魏哲家：未與其他公司合資	1.0	moderately positive
+2025-04-16	蘇姿丰夜宴代工夥伴 稱曾與美討論半導體供應鏈	0.0	neutral
+2025-04-13	投資人避險買黃金 每盎司金價破3200美元創新高	1.0	moderately positive
+2025-04-10	桃竹竹苗首長因應關稅座談 啟動跨區合作、推產業轉型	1.0	moderately positive
+2025-04-10	總統賴清德投書彭博 4點因應川普對等關稅	0.0	neutral
+2025-04-08	美關稅衝擊台漁產外銷 農業部提180億元方案紓困	-1.0	moderately negative
+2025-04-08	經長對關稅衝擊三緘其口 地方估產業影響喊話中央助企業	-0.5	mildly negative
+2025-04-07	因應關稅變局 蔣萬安召集北北基桃4市會議	0.0	neutral
+2025-04-04	美對台祭32%關稅 學者估GDP成長恐難保3	-1.0	moderately negative
+2025-03-31	台積電高雄2奈米擴產典禮 卓揆：根留台灣	0.0	neutral
+2025-03-25	美國擬下週公布對等關稅 台經院：農產品衝擊大	-1.0	moderately negative
+2025-03-19	立委憂台積赴美人才技術外流 國發會：台積電有能力控管	-1.0	moderately negative
+2025-03-13	台大護理師均薪7萬引議 邱泰源：數據含獎金、年終	0.0	neutral
+2025-03-10	台積電一度跌破千元大關 鴻海、大立光盤下震盪	-1.0	moderately negative
+2025-03-04	金管會研擬「金金併」規則 調高公開收購門檻、以現金為主	0.5	mildly positive
+2025-02-26	暫緩收取750元審查費 NCC：已獲財政部同意停徵1年	1.0	moderately positive
+2025-02-18	調查：6成上班族3年未調薪 其中12%已10年未加薪	-1.0	moderately negative
+2025-02-13	金管會研擬虛擬資產專法草案 准許銀行發行穩定幣	1.0	moderately positive
+2025-02-09	網購國外3C產品需繳納750元審查費 NCC為何調整規範？哪些情況不用？	-1.0	moderately negative
+2025-02-03	台股蛇年首交易日跌830點 台幣對美元也貶2.86角	-1.0	moderately negative
+2025-01-21	川普撤銷電動車補助、開採石油 台股開盤小幅震盪	-0.5	mildly negative
+2025-01-14	美國擬分3級列管AI晶片出口 台灣、日韓等皆不受限	-1.0	moderately negative
+2025-01-07	黃仁勳現身全球最大CES電子展 宣布推新顯卡、AI模型訓練平台	1.0	moderately positive
+2024-12-31	台股年底封關日跌155點 收盤守住2萬3000點大關	-1.0	moderately negative
+2024-12-19	美股重挫超過千點影響台股 金管會喊話我上市櫃營收亮眼	-0.5	mildly negative
+2024-12-12	那斯達克指數首破2萬 馬斯克資產估逾4千億美元	1.0	moderately positive
+2024-12-09	兩大外送平台併購案延長審議 公平會最晚明年3/21公布結果	-1.0	moderately negative
+2024-12-02	童子賢談產業致勝關鍵 不排碳、好用的電力是優勢	1.0	moderately positive
+2024-11-26	卓揆參與早餐會聆聽企業建言 吳東亮盼政策協助中小企業加薪	1.0	moderately positive
+2024-11-19	花蓮震後推國際觀光團補助 旅行社業者：交通問題最困擾	-1.0	moderately negative
