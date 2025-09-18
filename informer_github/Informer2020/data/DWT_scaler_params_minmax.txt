@@ -1,0 +1,3 @@
+Min values: [ 8480.  8870.  8268.  8350. 64841.  8350.]
+Max values: [ 18519.  18650.  18438.  18515. 819257.  18515.]
+Feature names: ['Open', 'High', 'Low', 'Close', 'Volume', 'Target']

@@ -1,0 +1,163 @@
+import argparse
+import os
+import torch
+import pandas as pd
+import numpy as np
+from exp.exp_informer import Exp_Informer
+
+# Load data to get columns
+#df = pd.read_csv('./data/financial_data.csv')
+#cols = ['Open', 'High', 'Low', 'Close', 'Volume', 'Amount'] + \
+#       [col for col in df.columns if 'sentiment_' in col]
+parser = argparse.ArgumentParser(description='[Informer] Long Sequences Forecasting')
+
+# Model settings
+parser.add_argument('--model', type=str, default='informer', help='model of experiment, options: [informer, informerstack, informerlight(TBD)]')
+parser.add_argument('--data', type=str, default='custom', help='data')
+parser.add_argument('--root_path', type=str, default='./data/', help='root path of the data file')
+parser.add_argument('--data_path', type=str, default='financial_data.csv', help='data file')    
+parser.add_argument('--features', type=str, default='MS', help='forecasting task, options:[M, S, MS]')
+parser.add_argument('--target', type=str, default='target', help='target feature in S or MS task')
+parser.add_argument('--freq', type=str, default='b', help='freq for time features encoding')
+parser.add_argument('--checkpoints', type=str, default='./checkpoints/', help='location of model checkpoints')
+# Sequence lengths
+parser.add_argument('--seq_len', type=int, default=10, help='input sequence length')
+parser.add_argument('--label_len', type=int, default=5, help='start token length')
+parser.add_argument('--pred_len', type=int, default=1, help='prediction sequence length')
+
+# Model architecture
+parser.add_argument('--enc_in', type=int, default=7, help='encoder input size')
+parser.add_argument('--dec_in', type=int, default=7, help='decoder input size')
+parser.add_argument('--c_out', type=int, default=7, help='output size')
+parser.add_argument('--d_model', type=int, default=512, help='dimension of model')
+parser.add_argument('--n_heads', type=int, default=8, help='num of heads')
+parser.add_argument('--e_layers', type=int, default=2, help='num of encoder layers')
+parser.add_argument('--d_layers', type=int, default=1, help='num of decoder layers')
+parser.add_argument('--s_layers', type=str, default='3,2,1', help='num of stack encoder layers')
+parser.add_argument('--d_ff', type=int, default=2048, help='dimension of fcn')
+parser.add_argument('--factor', type=int, default=5, help='probsparse attn factor')
+parser.add_argument('--padding', type=int, default=0, help='padding type')
+parser.add_argument('--distil', action='store_false', help='whether to use distilling in encoder', default=True)
+parser.add_argument('--dropout', type=float, default=0.1, help='dropout')
+parser.add_argument('--attn', type=str, default='prob', help='attention used in encoder, options:[prob, full]')
+parser.add_argument('--embed', type=str, default='timeF', help='time features encoding, options:[timeF, fixed, learned]')
+parser.add_argument('--activation', type=str, default='gelu', help='activation')
+parser.add_argument('--output_attention', action='store_true', help='whether to output attention in encoder')
+parser.add_argument('--mix', action='store_false', help='use mix attention in generative decoder', default=True)
+parser.add_argument('--do_predict', action='store_true', help='whether to predict unseen future data')
+
+# Training settings
+parser.add_argument('--batch_size', type=int, default=1, help='batch size of train input data')
+parser.add_argument('--learning_rate', type=float, default=1e-4, help='optimizer learning rate')
+parser.add_argument('--loss', type=str, default='mse', help='loss function')
+parser.add_argument('--lradj', type=str, default='type1', help='adjust learning rate')
+parser.add_argument('--train_epochs', type=int, default=50, help='train epochs')
+parser.add_argument('--patience', type=int, default=10, help='early stopping patience')
+parser.add_argument('--des', type=str, default='exp', help='exp description')
+
+# Device settings
+parser.add_argument('--use_gpu', type=bool, default=True, help='use gpu')
+parser.add_argument('--gpu', type=int, default=0, help='gpu')
+parser.add_argument('--use_multi_gpu', action='store_true', help='use multiple gpus', default=False)
+parser.add_argument('--devices', type=str, default='0,1,2,3', help='device ids of multiple gpus')
+parser.add_argument('--use_amp', action='store_true', help='use automatic mixed precision training', default=False)
+
+# Data processing
+parser.add_argument('--cols', type=str, nargs='+', help='certain cols from the data files as the input features')
+parser.add_argument('--num_workers', type=int, default=0, help='data loader num workers')
+parser.add_argument('--itr', type=int, default=1, help='experiments times')
+parser.add_argument('--scale', action='store_true', help='whether to scale data', default=False)
+parser.add_argument('--inverse', action='store_true', help='inverse output data', default=False)
+parser.add_argument('--timeenc', type=int, default=0, help='time encoding method')
+parser.add_argument('--scaler_type', type=str, default='standard',
+                    help='type of scaler to use for data normalization, options:[standard, minmax, doubleminmax]')
+
+args = parser.parse_args()
+
+# Set up GPU
+args.use_gpu = True if torch.cuda.is_available() and args.use_gpu else False
+if args.use_gpu and args.use_multi_gpu:
+    args.devices = args.devices.replace(' ','')
+    device_ids = args.devices.split(',')
+    args.device_ids = [int(id_) for id_ in device_ids]
+    args.gpu = args.device_ids[0]
+
+# Load data to get columns
+df = pd.read_csv(os.path.join(args.root_path, args.data_path))
+#print("Data shape:", df.shape)
+#print("Data info:")
+#print(df.describe())
+#print("Any NaN values:", df.isna().sum().sum())
+#print("Any infinite values:", np.isinf(df.select_dtypes(include=np.number)).sum().sum())
+
+if args.cols is None:
+    #Include target in cols list initially
+   args.cols = list(df.columns)
+   args.cols.remove('date')  # Remove date only
+   #args.cols.remove('target')
+	
+#print("Selected columns:", args.cols)
+
+# Set frequency details
+args.detail_freq = args.freq
+args.freq = args.freq[-1:]
+
+# Add after line 91 (after args.freq = args.freq[-1:])
+args.s_layers = [int(s_l) for s_l in args.s_layers.replace(' ','').split(',')]
+
+data_parser = {
+    'ETTh1':{'data':'ETTh1.csv','T':'OT','M':[7,7,7],'S':[1,1,1],'MS':[7,7,1]},
+    'ETTh2':{'data':'ETTh2.csv','T':'OT','M':[7,7,7],'S':[1,1,1],'MS':[7,7,1]},
+    'ETTm1':{'data':'ETTm1.csv','T':'OT','M':[7,7,7],'S':[1,1,1],'MS':[7,7,1]},
+    'ETTm2':{'data':'ETTm2.csv','T':'OT','M':[7,7,7],'S':[1,1,1],'MS':[7,7,1]},
+    'WTH':{'data':'WTH.csv','T':'WetBulbCelsius','M':[12,12,12],'S':[1,1,1],'MS':[12,12,1]},
+    'ECL':{'data':'ECL.csv','T':'MT_320','M':[321,321,321],'S':[1,1,1],'MS':[321,321,1]},
+    'Solar':{'data':'solar_AL.csv','T':'POWER_136','M':[137,137,137],'S':[1,1,1],'MS':[137,137,1]},
+    'custom': {
+        'data': args.data_path,
+        'T': 'Target',
+        'M': [48, 48, 48],
+        'S': [1, 1, 1],
+        'MS': [48, 48, 1]
+		#'MS': [20,20,1]
+    },
+}
+
+if args.data in data_parser.keys():
+    data_info = data_parser[args.data]
+    args.data_path = data_info['data']
+    args.target = data_info['T']
+    args.enc_in, args.dec_in, args.c_out = data_info[args.features]
+
+print('Args in experiment:')
+print(args)
+
+# Create experiment
+exp = Exp_Informer(args)
+
+# Training loop
+for ii in range(args.itr):
+    # setting record of experiments
+    setting = f'{args.model}_{args.data}_ft{args.features}_sl{args.seq_len}_ll{args.label_len}_pl{args.pred_len}_dm{args.d_model}_nh{args.n_heads}_el{args.e_layers}_dl{args.d_layers}_df{args.d_ff}_at{args.attn}_fc{args.factor}_eb{args.embed}_dt{args.distil}_{args.des}_freq{args.freq}_{ii}'
+    
+    if not args.do_predict:
+        print(f'>>>>>>>start training : {setting}>>>>>>>>>>>>>>>>>>>>>>>>>>>')
+        exp.train(setting)
+        
+        print(f'>>>>>>>testing : {setting}<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<')
+        exp.test(setting)
+        
+        print(f'>>>>>>>predicting : {setting}<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<')
+        exp.predict(setting, True)
+    else:
+        checkpoint_path = os.path.join(args.checkpoints, 'checkpoint.pth')
+        if not os.path.exists(checkpoint_path):
+            raise FileNotFoundError(f"Checkpoint not found at {checkpoint_path}. Please ensure the checkpoint exists.")
+        print(f"Loading checkpoint from {checkpoint_path}")
+        exp.model.load_state_dict(torch.load(checkpoint_path))
+
+        # Perform prediction
+        print(f'>>>>>>>predicting : {setting}<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<')
+        exp.predict(setting, load=False)
+        
+    torch.cuda.empty_cache()
